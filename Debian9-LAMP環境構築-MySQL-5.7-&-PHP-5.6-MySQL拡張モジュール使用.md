@@ -1,11 +1,12 @@
 MySQL拡張モジュールを使用した古いプログラムの動作環境を構築するためのメモ
 
 1. パッケージのアップデートの確認
+```
 su -
 apt update
 apt list --upgratable
 apt upgrade
-
+```
 2. Debian9 LAMP環境構築
 
 2.1 mysqlインストール
@@ -16,6 +17,7 @@ apt upgrade
   https://dev.mysql.com/doc/mysql-apt-repo-quick-guide/en/#repo-qg-apt-repo-manual-setup
   https://dbahire.com/how-to-install-mysql-server-on-debian-stretch/
 
+```
 su -
 apt-key adv --keyserver pgp.mit.edu --recv-keys 5072E1F5
 
@@ -25,7 +27,7 @@ deb-src http://repo.mysql.com/apt/debian/ stretch mysql-5.7
 
 apt update
 apt show mysql-server
-
+```
 
 2.2 php インストール
 
