@@ -31,6 +31,14 @@ $ su -
 ```
 
 2.2. php インストール
+非公式リポジトリからインストールする方法もあるが、誰が運用しているリポジトリかわからない物を使用するのは不安だ。  
+https://stackoverflow.com/questions/46378017/install-php5-6-in-debian-9
+
+ソースからビルドするしかないかな。  
+http://jp2.php.net/downloads.php#v5.6.34  
+http://jp2.php.net/ChangeLog-5.php  
+http://www.phppro.jp/phpmanual/install_linux.php  
+http://phpinternalsbook-ja.com/build_system/building_php.html  
 
 2.3. apache インストール
 ```
