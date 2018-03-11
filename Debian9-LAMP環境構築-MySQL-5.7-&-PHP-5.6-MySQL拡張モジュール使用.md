@@ -33,3 +33,7 @@ $ su -
 2.2. php インストール
 
 2.3. apache インストール
+```
+$ su -
+# apt install apatche2
+```
