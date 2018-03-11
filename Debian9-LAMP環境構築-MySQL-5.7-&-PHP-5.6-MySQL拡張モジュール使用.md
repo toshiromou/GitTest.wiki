@@ -27,7 +27,7 @@ $ su -
 # deb-src http://repo.mysql.com/apt/debian/ stretch mysql-5.7
 
 # apt update
-# apt show mysql-server
+# apt install mysql-server
 ```
 
 2.2. php インストール
