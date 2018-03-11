@@ -13,8 +13,8 @@ apt upgrade
 　Debian9からMySQLはMariaDBに置き換えられたらしい。
 　MySQL拡張モジュールからMariaDBには接続できないようなので、Mysql 5.7をインストールできるようにする。
 
-　参考リンク
-  https://dev.mysql.com/doc/mysql-apt-repo-quick-guide/en/#repo-qg-apt-repo-manual-setup
+　参考リンク  
+  https://dev.mysql.com/doc/mysql-apt-repo-quick-guide/en/#repo-qg-apt-repo-manual-setup  
   https://dbahire.com/how-to-install-mysql-server-on-debian-stretch/
 
 ```
